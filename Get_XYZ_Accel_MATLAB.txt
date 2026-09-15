@@ -1,0 +1,54 @@
+% Column 1 (Equipment):1 is WT901BLE68(c2:9c:fe:55:b4:30)   
+% Column 2: Chip Time
+% Column 3: Acceleration X(g)
+% Column 4: Acceleration Y(g)
+% Column 5: Acceleration Z(g)
+% Column 6: Angular velocity X(°/s)
+% Column 7: Angular velocity Y(°/s)
+% Column 8: Angular velocity Z(°/s)
+% Column 9: Angle X(°)
+% Column 10: Angle Y(°)
+% Column 11: Angle Z(°)
+% Column 12: Magnetic field X(ʯt)
+% Column 13: Magnetic field Y(ʯt)
+% Column 14: Magnetic field Z(ʯt)
+% Column 15: Temperature(℃)
+% Column 16: Pressure(Pa)
+% Column 17: Height(m)
+% Column 18: Quaternions 0
+% Column 19: Quaternions 1
+% Column 20: Quaternions 2
+% Column 21: Quaternions 3
+
+function d = readMatData(file)
+
+    if nargin<1
+        disp('默认数据')
+        file='data.mat';
+    else
+        disp(file);
+    end
+
+    disp('加载mat文件')
+    load('data.mat')
+    
+    S=whos;
+    len = length(S)-1;
+    dend = eval(S(len).name);
+    d1 = eval(S(1).name);
+    len_m = length(d1);
+    len_n = length(d1(1,:));
+
+    d=zeros(len_m*(len-1)+length(dend),len_n);
+
+    for i=1:len-1
+        dTemp = eval(S(i).name);
+        d(len_m*(i-1)+1:len_m*i,:)=[dTemp];
+    end
+
+    d(len_m*(len-1)+1:len_m*(len-1)+length(dend),:) = dend;
+
+    % Only keep columns 3, 4, and 5
+    d = d(:,3:5);
+
+end
