@@ -1,0 +1,75 @@
+{
+  "motor": {
+    "name": "Tecnotion UF3",
+    "continuous_force_N": 19.5,
+    "peak_force_N": 42.5,
+    "max_speed_m_s": 5.1,
+    "force_constant_N_Arms": 12.3,
+    "continuous_current_Arms": 1.58,
+    "peak_current_Arms": 3.5,
+    "back_emf_Vpk_ll_per_m_s": 10.1,
+    "resistance_phase_ohm_25C": 3.5,
+    "inductance_phase_H": 0.00124,
+    "electrical_pitch_m": 0.024,
+    "max_bus_voltage_V": 60.0,
+    "coil_length_m": 0.049,
+    "coil_mass_kg": 0.045,
+    "thermal_resistance_K_W": 2.4,
+    "thermal_time_constant_s": 34.0,
+    "max_coil_temperature_C": 110.0
+  },
+  "stage": {
+    "total_mass_kg": 1.0,
+    "track_length_m": 0.072,
+    "end_clearance_m": 0.002,
+    "verified_stroke_m": null,
+    "guide_damping_Ns_m": 2.0,
+    "guide_stiffness_N_m": 0.0,
+    "force_derating": 0.9,
+    "bus_voltage_V": 60.0,
+    "voltage_utilization": 0.9,
+    "drive_peak_current_Arms": 3.5,
+    "drive_continuous_current_Arms": 1.58,
+    "mount_temperature_C": 20.0
+  },
+  "specimen": {
+    "masses_kg": [
+      0.2,
+      0.2,
+      0.2
+    ],
+    "story_stiffness_N_m": [
+      159.46,
+      159.46,
+      159.46
+    ],
+    "damping_ratios": [
+      0.03,
+      0.03,
+      0.03
+    ]
+  },
+  "harmonics": [
+    [
+      1.5,
+      0.003,
+      0.0
+    ],
+    [
+      4.5,
+      0.0006,
+      0.5
+    ],
+    [
+      7.5,
+      0.00025,
+      1.0
+    ]
+  ],
+  "dt_s": 0.002,
+  "earthquake_csv": "None",
+  "earthquake_units": "g",
+  "synthetic_pga_g": 0.35,
+  "seed": 496,
+  "replay_utilization": 0.85
+}

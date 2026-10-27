@@ -1,0 +1,22 @@
+{
+  "motor": "Tecnotion UF3",
+  "mass_kg": 1.0,
+  "assumed_stroke_mm": 18.999999999999993,
+  "rigid_10Hz_amplitude_mm": 6.283657094818897,
+  "mode_frequencies_Hz": [
+    2.0000086934993364,
+    5.603899830253526,
+    8.097869878304818
+  ],
+  "earthquake_scale": 0.3148614784813617,
+  "replay_PGA_g": 0.11020151746847656,
+  "earthquake_utilization": {
+    "travel": 0.8499999999997883,
+    "speed": 0.01526926523562295,
+    "peak_force": 0.0229246329371466,
+    "continuous_force": 0.016594915581151125,
+    "voltage": 0.024207024286103537,
+    "repeated_temperature": 0.00024194069646977172
+  },
+  "timestep_force_error_fraction": 4.1724580478201e-05
+}
